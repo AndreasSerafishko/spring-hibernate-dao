@@ -1,0 +1,8 @@
+CREATE TABLE IF NOT EXISTS persons (
+    id BIGINT PRIMARY KEY AUTO_INCREMENT,
+    name VARCHAR(255) NOT NULL,
+    surname VARCHAR(255) NOT NULL,
+    age INT,
+    phone_number VARCHAR(50),
+    city VARCHAR(255) NOT NULL
+);
